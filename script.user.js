@@ -1,10 +1,10 @@
 // ==UserScript==
 // @name         JAVLibrary - 自动更新 & 帖子增强 (全帖聚合无缝版)
 // @namespace    http://tampermonkey.net/
-// @version      4.3.0
+// @version      3.7.119
 // @description  支持全贴跨分页只看该作者合并至第一页（完美渲染图文/引用/链接）、自动插图、搜索跳转及原生右键兼容
 // @author       manxyf
-// @match        *://www.h103n.com/cn/*
+// @match        *://www.e100k.com/cn/*
 // @grant        GM_xmlhttpRequest
 // @run-at       document-end
 // @updateURL    https://raw.githubusercontent.com/manxyf/autojav/main/script.user.js
